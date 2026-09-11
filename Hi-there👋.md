@@ -1,0 +1,1 @@
+I am a third-year student majoring in Facility and Fire Protection Engineering. I am currently participating in an internship program to gain hands-on experience in the field. I hope to learn a lot from the open-source lectures and make the most of this opportunity.
